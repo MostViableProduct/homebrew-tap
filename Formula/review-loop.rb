@@ -1,8 +1,8 @@
 class ReviewLoop < Formula
   desc "Enforced Codex adversarial review inside Claude Code"
   homepage "https://github.com/MostViableProduct/review-loop"
-  url "https://github.com/MostViableProduct/review-loop/releases/download/v1.3.2/review-loop-1.3.2.tar.gz"
-  sha256 "96e646ce49223a35dd53b16cc91d0047a602b24f8801e3de5b383404067401ab"
+  url "https://github.com/MostViableProduct/review-loop/releases/download/v2.0.0/review-loop-2.0.0.tar.gz"
+  sha256 "6546a07e090c817037f53af57058c3e23f817fc9a4cb89108543a4d6233c7235"
   license "MIT"
 
   depends_on "git"
